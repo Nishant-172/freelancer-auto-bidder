@@ -8,7 +8,7 @@ Runs every **2 hours** in the cloud via **GitHub Actions** (even when your lapto
 3. Filters out high-competition (>20 bids), NDA/Recruiter-only, unverified payment, and off-platform contact spam (`WhatsApp`, `Telegram`, `gmail.com`, etc.).
 4. Analyzes existing competitor bids to pick an accessible, competitive price & timeline.
 5. Generates a tailored proposal as **Priyanka Jain (with Nishant Kumar)** with your Behance & Netlify portfolio links (and optional Gemini AI tailoring if `GEMINI_API_KEY` is set).
-6. Emails a 2-hour summary report to `nishantkumarrodezweb@gmail.com`.
+6. Emails a 2-hour summary report to `nishantkumarrodezweb@gmail.com` and `info.jainpriyanka09@gmail.com`.
 
 ## Setup Steps (5 Minutes)
 
