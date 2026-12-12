@@ -82,7 +82,8 @@ class FreelancerClient:
         self.session = requests.Session()
         self.session.headers.update(
             {
-                "freelancer-oauth-v1": token,
+                "freelancer-oauth-v1": token.strip(),
+                "Authorization": f"Bearer {token.strip()}",
                 "Content-Type": "application/json",
                 "Accept": "application/json",
             }
